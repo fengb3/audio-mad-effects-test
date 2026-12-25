@@ -1,15 +1,7 @@
-# 音 MAD 动效台测试
+# 拍切 · 音 MAD 动效台测试
 
-用 MIDI 音符反复触发图片和视频动效的中文离线工具。可编辑选段、组合裁切框与逐音动效，导出透明 PNG 序列、纯色 MP4 或彩色与遮罩双 MP4。
+[单文件 HTML](dist/拍切.html) · [离线包](dist/拍切.zip) · [操作手册](使用说明.md) · [验收记录](验收.md)
 
-**[下载离线 ZIP](./offline.zip)**，完整解压后用桌面 Chrome 或 Edge 打开 index.html。点击「BPM 循环」即可看测试图随节拍缩放。导入自己的素材后，点击「导入 MIDI」选择分轨和通道，再点「对轨」。
+Windows 桌面 Chrome 直接打开。开发环境先 npm ci，再 npm run build 和 npm test。build.cjs 使用 esbuild 内联 Paper.js、Mediabunny 和应用脚本，fflate 生成离线包。验证脚本从 dist 取产物，在临时目录断网测试。当前交付物以 dist 为准。根目录 offline.zip 和测试结果.md 归属首轮。
 
-[中文说明](使用说明.md) · [测试结果与已知限制](测试结果.md) · [AE 导入脚本](音%20MAD%20动效台测试.jsx) · [AI 操作指南](SKILL.md)
-
-AE 2021 宿主验证待完成。JSON 导入只能部分还原动画，完整画面建议用渲染序列或双 MP4。
-
-## 制作用时
-
-**8 分 22 秒**，取自下图中首次开发交付的 Codex 会话计时。截图保留了更名前的应用名称。
-
-![首次开发需求与交付记录，制作用时 8 分 22 秒](docs/time.png)
+工程和库使用拍切自身格式。AE 合成请从 AE 动画 JSON 或单轨 AE 进入。路径字典和变化帧在 ae.js 生成。jsx-check.cjs 只模拟部分宿主 API。
