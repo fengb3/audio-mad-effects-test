@@ -1,0 +1,158 @@
+{
+  "format": "ytpmv-material-effects",
+  "fps": 60,
+  "bpm": 120,
+  "delay": 0,
+  "tracks": [
+    {
+      "name": "测试图",
+      "kind": "test",
+      "speed": 1,
+      "start": 0,
+      "end": 59,
+      "play": "正放",
+      "tail": "定格",
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "delay": 0,
+      "channel": 0,
+      "track": -1,
+      "notes": [],
+      "before": "隐藏",
+      "flip": "关闭",
+      "turn": 0,
+      "parts": [],
+      "fx": [
+        {
+          "type": "缩放",
+          "a": 125,
+          "b": 100,
+          "y0": 125,
+          "y1": 100,
+          "lock": true,
+          "len": 30,
+          "ease": "线性",
+          "curve": "0.25,0.1,0.25,1",
+          "angle": 0
+        }
+      ],
+      "mask": [],
+      "motion": "整体"
+    },
+    {
+      "name": "alpha.png",
+      "kind": "image",
+      "speed": 1,
+      "start": 0,
+      "end": 59,
+      "play": "正放",
+      "tail": "定格",
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "delay": 0,
+      "channel": 0,
+      "track": -1,
+      "notes": [],
+      "before": "隐藏",
+      "flip": "关闭",
+      "turn": 0,
+      "parts": [
+        {
+          "type": "矩形",
+          "op": "并集",
+          "w": 500,
+          "h": 400,
+          "x": 0,
+          "y": 0,
+          "r": 0,
+          "n": 5,
+          "angle": 0,
+          "ax": 0,
+          "ay": 0,
+          "line": 0,
+          "color": "#ffffff",
+          "alpha": 100,
+          "fx": []
+        }
+      ],
+      "fx": [
+        {
+          "type": "缩放",
+          "a": 125,
+          "b": 100,
+          "y0": 125,
+          "y1": 100,
+          "lock": true,
+          "len": 30,
+          "ease": "线性",
+          "curve": "0.25,0.1,0.25,1",
+          "angle": 0
+        }
+      ],
+      "mask": [],
+      "motion": "整体"
+    },
+    {
+      "name": "numbered.mp4",
+      "kind": "video",
+      "speed": 1,
+      "start": 0,
+      "end": 100,
+      "play": "正放",
+      "tail": "定格",
+      "x": 7,
+      "y": 0,
+      "size": 100,
+      "delay": 0,
+      "channel": 0,
+      "track": -1,
+      "notes": [
+        {
+          "tick": 0,
+          "track": 1,
+          "channel": 1,
+          "key": 60,
+          "time": 0
+        },
+        {
+          "tick": 576,
+          "track": 1,
+          "channel": 1,
+          "key": 62,
+          "time": 0.55
+        },
+        {
+          "tick": 576,
+          "track": 1,
+          "channel": 2,
+          "key": 64,
+          "time": 0.55
+        }
+      ],
+      "before": "隐藏",
+      "flip": "关闭",
+      "turn": 0,
+      "parts": [],
+      "fx": [
+        {
+          "type": "缩放",
+          "a": 125,
+          "b": 100,
+          "y0": 125,
+          "y1": 100,
+          "lock": true,
+          "len": 30,
+          "ease": "线性",
+          "curve": "0.25,0.1,0.25,1",
+          "angle": 0
+        }
+      ],
+      "mask": [],
+      "motion": "整体",
+      "midi": "tempo.mid"
+    }
+  ],
+  "version": 33
+}
